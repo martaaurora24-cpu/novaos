@@ -16,6 +16,10 @@ cat NovaOS.iso.part-* > NovaOS.iso
 ```
 
 Confira o SHA-256 do arquivo final:
-`95647a86cfb24dbc67ae8c3f79f71c323a13a7dfea997377450b622a3bb0b115`
+`ac0869d4823dce36737e19b4aafc6e7d987b5147dddbbfd9b725eab7b804d6e0`
 
 Depois grave num pendrive com Rufus ou balenaEtcher.
+
+## Versão leve (721,8 MB)
+
+ISO reduzida (era 1,4 GB), instalação de ~2,0 GB. Navegador: Firefox (clique no 🦊 do Dock; na primeira vez baixa o pacote oficial da Mozilla, ~80 MB, com verificação SHA-512 — precisa de internet).
